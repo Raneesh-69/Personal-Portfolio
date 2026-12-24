@@ -499,13 +499,13 @@
           this.particleCount = isMobile ? 14 : 24;
           this.isVisible = false;
           this.frame = 0;
-          this.animationFrameId = null;
 
           this.resizeCanvas();
           window.addEventListener("resize", () => this.resizeCanvas());
           this.setupVisibilityObserver();
 
           this.initParticles();
+          this.animate();
         }
 
         setupVisibilityObserver() {
@@ -513,16 +513,12 @@
             (entries) => {
               if (entries[0]) {
                 this.isVisible = entries[0].isIntersecting;
-                if (this.isVisible) this.scheduleAnimation();
               }
             },
             { threshold: 0.05 }
           );
 
           observer.observe(this.section);
-          document.addEventListener("visibilitychange", () => {
-            if (!document.hidden && this.isVisible) this.scheduleAnimation();
-          });
         }
 
         resizeCanvas() {
@@ -580,8 +576,8 @@
         }
 
         animate() {
-          this.animationFrameId = null;
           if (document.hidden || !this.isVisible) {
+            requestAnimationFrame(() => this.animate());
             return;
           }
 
@@ -596,13 +592,7 @@
           if (this.frame % 2 === 0) {
             this.drawConnections();
           }
-          this.scheduleAnimation();
-        }
-
-        scheduleAnimation() {
-          if (this.animationFrameId !== null || document.hidden || !this.isVisible) return;
-
-          this.animationFrameId = requestAnimationFrame(() => this.animate());
+          requestAnimationFrame(() => this.animate());
         }
       }
 
