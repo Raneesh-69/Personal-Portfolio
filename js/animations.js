@@ -72,7 +72,6 @@ class CustomCursor {
   init() {
     this.createCursor();
     this.setupListeners();
-    this.animate();
   }
 
   createCursor() {
@@ -102,6 +101,7 @@ class CustomCursor {
       this.y ||= e.clientY;
       this.glowX ||= e.clientX;
       this.glowY ||= e.clientY;
+      this.scheduleAnimation();
     });
 
     document.addEventListener("pointerenter", (e) => {
@@ -129,6 +129,7 @@ class CustomCursor {
       this.glowY = e.clientY;
       if (this.cursor) this.cursor.style.opacity = "1";
       if (this.glow) this.glow.style.opacity = "1";
+      this.scheduleAnimation();
     };
 
     // pointerleave on document is not reliable when the pointer exits the viewport.
@@ -186,7 +187,24 @@ class CustomCursor {
 
   animate() {
     this.updateCursor();
-    this.animationFrameId = requestAnimationFrame(() => this.animate());
+
+    if (
+      Math.abs(this.targetX - this.x) > 0.1 ||
+      Math.abs(this.targetY - this.y) > 0.1 ||
+      Math.abs(this.targetX - this.glowX) > 0.1 ||
+      Math.abs(this.targetY - this.glowY) > 0.1
+    ) {
+      this.scheduleAnimation();
+    }
+  }
+
+  scheduleAnimation() {
+    if (this.animationFrameId !== null) return;
+
+    this.animationFrameId = requestAnimationFrame(() => {
+      this.animationFrameId = null;
+      this.animate();
+    });
   }
 }
 

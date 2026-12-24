@@ -709,7 +709,7 @@
         <div class="tech-node-glow"></div>
 
         <img
-          src="icons/power-bi-1024px.png"
+          src="icons/microsoft-power-bi-1024px.png"
           alt="Power BI"
         >
 
@@ -2649,9 +2649,7 @@
   ↑
 </button>
 
-<div class="rope-robot" aria-hidden="true">
-      <img src="img/rope-robot.png" alt="" />
-    </div>
+<div class="rope-robot" aria-hidden="true"></div>
 
     <!--form script-->
     <script src="./js/form.js"></script>
@@ -2679,15 +2677,27 @@
 
       if (canvas && ctx && heroSection && !prefersReducedMotion) {
         let isHeroVisible = true;
+        let animationFrameId = null;
         const heroObserver = new IntersectionObserver(
           (entries) => {
             if (entries[0]) {
               isHeroVisible = entries[0].isIntersecting;
+              if (isHeroVisible) scheduleAnimation();
             }
           },
           { threshold: 0.05 }
         );
         heroObserver.observe(heroSection);
+
+        document.addEventListener("visibilitychange", () => {
+          if (!document.hidden && isHeroVisible) scheduleAnimation();
+        });
+
+        function scheduleAnimation() {
+          if (animationFrameId === null && isHeroVisible && !document.hidden) {
+            animationFrameId = requestAnimationFrame(animate);
+          }
+        }
 
         function resizeCanvas() {
           canvas.width = heroSection.offsetWidth;
@@ -2753,8 +2763,8 @@
         }
 
         function animate() {
+          animationFrameId = null;
           if (document.hidden || !isHeroVisible) {
-            requestAnimationFrame(animate);
             return;
           }
 
@@ -2770,10 +2780,10 @@
             drawConnections();
           }
 
-          requestAnimationFrame(animate);
+          scheduleAnimation();
         }
 
-        animate();
+        scheduleAnimation();
       } else if (canvas && prefersReducedMotion) {
         canvas.style.display = "none";
       }
@@ -2794,13 +2804,13 @@
           this.particleCount = isMobile ? 14 : 24;
           this.isVisible = false;
           this.frame = 0;
+          this.animationFrameId = null;
 
           this.resizeCanvas();
           window.addEventListener("resize", () => this.resizeCanvas());
           this.setupVisibilityObserver();
 
           this.initParticles();
-          this.animate();
         }
 
         setupVisibilityObserver() {
@@ -2808,12 +2818,16 @@
             (entries) => {
               if (entries[0]) {
                 this.isVisible = entries[0].isIntersecting;
+                if (this.isVisible) this.scheduleAnimation();
               }
             },
             { threshold: 0.05 }
           );
 
           observer.observe(this.section);
+          document.addEventListener("visibilitychange", () => {
+            if (!document.hidden && this.isVisible) this.scheduleAnimation();
+          });
         }
 
         resizeCanvas() {
@@ -2871,8 +2885,8 @@
         }
 
         animate() {
+          this.animationFrameId = null;
           if (document.hidden || !this.isVisible) {
-            requestAnimationFrame(() => this.animate());
             return;
           }
 
@@ -2887,7 +2901,13 @@
           if (this.frame % 2 === 0) {
             this.drawConnections();
           }
-          requestAnimationFrame(() => this.animate());
+          this.scheduleAnimation();
+        }
+
+        scheduleAnimation() {
+          if (this.animationFrameId !== null || document.hidden || !this.isVisible) return;
+
+          this.animationFrameId = requestAnimationFrame(() => this.animate());
         }
       }
 
