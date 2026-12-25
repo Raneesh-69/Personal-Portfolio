@@ -109,7 +109,107 @@ const projects = {
     </p>
   `,
   },
+  "surety-insurance-management": {
+    title: "Surety (Insurance Management Platform)",
+    category: "Full-Stack • Django • Cloud",
 
+    description: `
+    <h4>1. Description</h4>
+    <p>
+      Surety is a full-stack insurance management web application designed to
+      streamline policy discovery, online applications, and approval workflows.
+      It connects customers with coverage options while giving administrators
+      a centralized dashboard to manage policies, customers, and statuses.
+    </p>
+
+    <h4>2. Problem Statement</h4>
+    <p>
+      Traditional insurance onboarding and policy administration often rely on
+      fragmented forms, manual tracking, and disconnected records. Surety
+      brings browsing, applications, approval states, and database management
+      together in one cohesive Django platform.
+    </p>
+
+    <h4>3. Features</h4>
+    <ul>
+      <li>📋 Policy browsing and discovery interface</li>
+      <li>📝 Streamlined online policy application flow</li>
+      <li>🔄 Application status and approval tracking</li>
+      <li>👨‍💼 Customer and policy management via Django Admin</li>
+      <li>🔐 Superuser authentication and role-based access</li>
+      <li>🎨 High-contrast editorial landing UI and certificate visual</li>
+      <li>📦 Static asset serving with WhiteNoise</li>
+      <li>🗄️ Flexible SQLite local / PostgreSQL production database setup</li>
+      <li>🚀 Blueprint-ready cloud deployment configuration</li>
+      <li>📱 Responsive layout across desktop and mobile views</li>
+    </ul>
+
+    <h4>4. Tech Stack</h4>
+    <ul>
+      <li>Python 3.13</li>
+      <li>Django 5.2</li>
+      <li>HTML5 &amp; CSS3</li>
+      <li>JavaScript</li>
+      <li>WhiteNoise</li>
+      <li>Gunicorn</li>
+      <li>dj-database-url &amp; psycopg</li>
+      <li>Pillow</li>
+      <li>Git &amp; GitHub</li>
+      <li>Render</li>
+    </ul>
+
+    <h4>5. System Architecture &amp; Tooling</h4>
+    <ul>
+      <li>Django MVT — Views, Templates, ORM Models, and Admin</li>
+      <li>Customer &amp; Insurance Apps — Domain models and workflows</li>
+      <li>PostgreSQL (<code>surety-db</code>) — Production relational storage</li>
+      <li>WhiteNoise — Production static file compression and serving</li>
+      <li>Gunicorn — WSGI application server</li>
+      <li><code>render.yaml</code> &amp; <code>build.sh</code> — Automated Render Blueprint provisioning</li>
+    </ul>
+
+    <h4>6. Workflow / Approach</h4>
+    <ul>
+      <li>Apply Django migrations for auth, customer, insurance, and session models</li>
+      <li>Serve static assets locally with <code>collectstatic</code> and in production via WhiteNoise</li>
+      <li>Provision database and web service together using the Render Blueprint</li>
+      <li>Create and manage staff/superuser credentials for admin oversight</li>
+      <li>Review, update, and track customer policy applications</li>
+    </ul>
+
+    <h4>7. Project Highlights</h4>
+    <ul>
+      <li>Built a full-stack Django insurance portal with a distinct Surety brand identity</li>
+      <li>Configured environment-driven database and static asset handling for cloud hosting</li>
+      <li>Set up reproducible deployment with <code>render.yaml</code> and Gunicorn</li>
+      <li>Structured admin workflows for managing customers, policies, and approvals</li>
+    </ul>
+
+    <p>
+      <strong>Implementation Note:</strong>
+      Local development defaults to Django's built-in server and SQLite/env
+      configuration. Production deployments require setting <code>DEBUG=0</code>,
+      a strong <code>SECRET_KEY</code>, <code>ALLOWED_HOSTS</code>, and a managed
+      PostgreSQL database.
+    </p>
+
+    <h4>8. Links</h4>
+    <p>
+      GitHub:
+      <a href="https://github.com/Raneesh-69/Surety-insurance-management"
+         target="_blank" rel="noopener noreferrer">
+        View Repository 🚀
+      </a>
+      <br><br>
+
+      Live Demo:
+      <a href="https://surety-insurance.onrender.com/"
+         target="_blank" rel="noopener noreferrer">
+        Open Surety
+      </a>
+    </p>
+  `,
+  },
   "ai-pdf-assistant": {
     title: "AI PDF Assistant (LLM-Powered Document Analyzer)",
     category: "NLP • LLM",

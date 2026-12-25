@@ -310,7 +310,9 @@ class FloatingImage {
 
 class PortfolioScrollMotion {
   constructor() {
-    this.cards = document.querySelectorAll(".project-card, .cert-card");
+    this.cards = Array.from(document.querySelectorAll(".project-card, .cert-card")).filter(
+      (card) => !card.closest(".certification-section")
+    );
 
     this.prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

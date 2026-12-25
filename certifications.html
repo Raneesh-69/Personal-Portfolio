@@ -81,7 +81,7 @@
 
     <!-- certifications -->
 
-    <div class="section particle-bg bg">
+    <div id="certifications" class="section particle-bg bg certification-section">
       <canvas class="particle-canvas"></canvas>
       <div class="container-fluid" style="position: relative; z-index: 1">
         <div class="col-md-12 img-sec text-center">
@@ -97,16 +97,90 @@
           </p>
         </div>
 
-        <div class="project-category">
+        <div class="certification-tabs" role="tablist" aria-label="Certification categories">
+          <button
+            class="certification-tab is-active"
+            id="primary-tab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="primary-panel"
+            tabindex="0"
+            data-cert-tab="primary"
+          >
+            Essential
+          </button>
+          <button
+            class="certification-tab"
+            id="additional-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="additional-panel"
+            tabindex="-1"
+            data-cert-tab="additional"
+          >
+            Minor
+          </button>
+          <button
+            class="certification-tab"
+            id="internship-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="internship-panel"
+            tabindex="-1"
+            data-cert-tab="internship"
+          >
+            Internship
+          </button>
+          <button
+            class="certification-tab"
+            id="hackathon-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="hackathon-panel"
+            tabindex="-1"
+            data-cert-tab="hackathon"
+          >
+            Hackathon
+          </button>
+          <button
+            class="certification-tab"
+            id="workshops-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="workshops-panel"
+            tabindex="-1"
+            data-cert-tab="workshops"
+          >
+            Workshops
+          </button>
+        </div>
+
+        <div
+          class="project-category certification-panel"
+          id="primary-panel"
+          role="tabpanel"
+          aria-labelledby="primary-tab"
+          data-cert-panel="primary"
+        >
           <div class="project-category-heading" data-aos="fade-up" data-aos-delay="250">
-            <p class="title">-MAIN CERTIFICATES</p>
-            <h3>Primary certifications</h3>
+            <p class="title">-ESSENTIAL CERTIFICATES</p>
+            <h3>Essential certifications</h3>
             <p class="para">Key certifications that represent my core expertise and credibility.</p>
           </div>
 
           <div class="project-grid">
             <div class="cert-card">
-              <img src="img/ML-Coursera.jpg" alt="Machine Learning Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ML-Coursera.jpg"
+                alt="Machine Learning Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Machine Learning</h3>
                 <p>by Andrew Ng</p>
@@ -118,7 +192,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/DS-Coursera.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/DS-Coursera.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Data Science</h3>
                 <p>by IBM</p>
@@ -130,7 +209,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/NLP -Coursera-img.png" alt="Natural Language Processing Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/NLP -Coursera-img.png"
+                alt="Natural Language Processing Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Natural Language Processing -->NLP</h3>
                 <p>by Packt Publishing</p>
@@ -142,7 +226,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/FS-main-img.png" alt="Full Stack Developer Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/FS-main-img.png"
+                alt="Full Stack Developer Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Full Stack Developer Specialization</h3>
                 <p>by Meta ♾️</p>
@@ -152,7 +241,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-Coursera-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-Coursera-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>DEVOPS SPECIALIZATION</h3>
                 <p>by KodeKloud ☁️</p>
@@ -163,29 +257,28 @@
                 </div>
               </div>
             </div>
-            <div class="cert-card">
-              <img src="img/Be10x png.png" alt="Be10x" />
-              <div class="cert-overlay">
-                <h3>AI Tools Workshop</h3>
-                <p>by Be10x Official</p>
-                <div class="cert-links">
-                  <a href="img/Be10x pdf.pdf" target="_blank" class="btn view">View Certificate</a>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
 
-        <div class="project-category project-category-secondary">
+        <div
+          class="project-category project-category-secondary certification-panel"
+          id="additional-panel"
+          role="tabpanel"
+          aria-labelledby="additional-tab"
+          data-cert-panel="additional"
+          hidden
+        >
           <div class="project-category-heading" data-aos="fade-up" data-aos-delay="250">
-            <p class="title">-ADDITIONAL CERTIFICATES</p>
-            <h3>Other certifications</h3>
-            <p class="para">Supplementary workshops and short courses.</p>
+            <p class="title">-MINOR CERTIFICATES</p>
+            <h3>Minor certifications</h3>
+            <p class="para">
+              Specialized courses and certificates across development, data science, and AI.
+            </p>
           </div>
 
           <div class="project-grid">
             <div class="cert-card">
-              <img src="img/Dotnetpic.png" alt=".Net Certificate" />
+              <img loading="lazy" decoding="async" src="img/Dotnetpic.png" alt=".Net Certificate" />
               <div class="cert-overlay">
                 <h3>.Net Certificate</h3>
                 <p>by Microsoft</p>
@@ -195,7 +288,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/kaggle-into the programming.png" alt="Kaggle Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/kaggle-into the programming.png"
+                alt="Kaggle Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Kaggle Certificate</h3>
                 <p>by Kaggle</p>
@@ -207,7 +305,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/intro to ml -kaggle.png" alt="Kaggle Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/intro to ml -kaggle.png"
+                alt="Kaggle Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Kaggle Certificate</h3>
                 <p>by Kaggle</p>
@@ -219,7 +322,7 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Kaggle-Python.png" alt="Kaggle" />
+              <img loading="lazy" decoding="async" src="img/Kaggle-Python.png" alt="Kaggle" />
               <div class="cert-overlay">
                 <h3>Python Certification</h3>
                 <p>by Kaggle</p>
@@ -231,7 +334,7 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/kaggle-pandas-png.png" alt="Kaggle" />
+              <img loading="lazy" decoding="async" src="img/kaggle-pandas-png.png" alt="Kaggle" />
               <div class="cert-overlay">
                 <h3>Pandas Certification</h3>
                 <p>by Kaggle</p>
@@ -243,7 +346,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-1 pic.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-1 pic.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -253,7 +361,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-2 pic.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-2 pic.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -263,7 +376,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-3 pic.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-3 pic.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -275,7 +393,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-4.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-4.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -285,7 +408,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-5.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-5.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -295,7 +423,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-6.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-6.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -305,7 +438,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-7.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-7.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -315,7 +453,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-8.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-8.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -325,7 +468,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-9.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-9.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -335,7 +483,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-10.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-10.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -345,7 +498,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-11.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-11.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -355,7 +513,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-12.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-12.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -365,7 +528,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-13.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-13.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -375,7 +543,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/claude-14.png" alt="Claude Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/claude-14.png"
+                alt="Claude Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Claude Certificate</h3>
                 <p>by Anthropic</p>
@@ -386,7 +559,12 @@
             </div>
 
             <div class="cert-card">
-              <img src="img/ML-1 -Coursera-png.png" alt="Machine Learning Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ML-1 -Coursera-png.png"
+                alt="Machine Learning Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Supervised Machine Learning Certificate</h3>
                 <p>by Stanford University</p>
@@ -399,7 +577,12 @@
             </div>
 
             <div class="cert-card">
-              <img src="img/ML-2-Coursera-png.png" alt="Machine Learning Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ML-2-Coursera-png.png"
+                alt="Machine Learning Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Advanced Learning Algorithms Certificate</h3>
                 <p>by Stanford University</p>
@@ -412,7 +595,12 @@
             </div>
 
             <div class="cert-card">
-              <img src="img/ML-3 -Coursera-png.png" alt="Machine Learning Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ML-3 -Coursera-png.png"
+                alt="Machine Learning Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Reinforcement Learning Certificate</h3>
                 <p>by Stanford University</p>
@@ -424,7 +612,7 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/NLP-1-img.png" alt="NLP Certificate" />
+              <img loading="lazy" decoding="async" src="img/NLP-1-img.png" alt="NLP Certificate" />
               <div class="cert-overlay">
                 <h3>Foundations of Data Science and Machine Learning coursera with Python</h3>
                 <p>by Packt</p>
@@ -434,7 +622,7 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/NLP-2-img.png" alt="NLP Certificate" />
+              <img loading="lazy" decoding="async" src="img/NLP-2-img.png" alt="NLP Certificate" />
               <div class="cert-overlay">
                 <h3>Introduction to NLP and Syntactic Processing</h3>
                 <p>by Packt</p>
@@ -444,7 +632,7 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/NLP-3-img.png" alt="NLP Certificate" />
+              <img loading="lazy" decoding="async" src="img/NLP-3-img.png" alt="NLP Certificate" />
               <div class="cert-overlay">
                 <h3>Advanced Semantic Processing</h3>
                 <p>by Packt</p>
@@ -454,7 +642,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-1-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-1-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Data Science Certificate</h3>
                 <p>by IBM</p>
@@ -464,7 +657,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-2-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-2-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>What is Data Science?</h3>
                 <p>by IBM</p>
@@ -474,7 +672,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-3-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-3-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Tools For Data Science</h3>
                 <p>by IBM</p>
@@ -484,7 +687,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-4-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-4-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Data Science Methodology</h3>
                 <p>by IBM</p>
@@ -494,7 +702,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-5-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-5-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Python for Data Science, AI & Development</h3>
                 <p>by IBM</p>
@@ -504,7 +717,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-6-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-6-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Python Project for Data Science</h3>
                 <p>by IBM</p>
@@ -514,7 +732,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-7-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-7-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Databases and SQL for Data Science with Python</h3>
                 <p>by IBM</p>
@@ -524,7 +747,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-8-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-8-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Data Analysis with Python</h3>
                 <p>by IBM</p>
@@ -534,7 +762,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/ds-ibm-9-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-9-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Data Visualization with Python</h3>
                 <p>by IBM</p>
@@ -545,7 +778,12 @@
             </div>
 
             <div class="cert-card">
-              <img src="img/ds-ibm-10-pic.png" alt="Data Science Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/ds-ibm-10-pic.png"
+                alt="Data Science Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Machine Learning with Python</h3>
                 <p>by IBM</p>
@@ -555,7 +793,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/FS-1-img.png" alt="Full Stack Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/FS-1-img.png"
+                alt="Full Stack Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Introduction to Front-End Development</h3>
                 <p>by Meta ♾️</p>
@@ -565,7 +808,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/FS-2-img.png" alt="Full Stack Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/FS-2-img.png"
+                alt="Full Stack Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Programming with JavaScript</h3>
                 <p>by Meta ♾️</p>
@@ -575,7 +823,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/FS-3-img.png" alt="Full Stack Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/FS-3-img.png"
+                alt="Full Stack Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Version Control with Git</h3>
                 <p>by Meta ♾️</p>
@@ -585,7 +838,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/FS-4-img.png" alt="Full Stack Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/FS-4-img.png"
+                alt="Full Stack Certificate"
+              />
               <div class="cert-overlay">
                 <h3>HTML and CSS in depth</h3>
                 <p>by Meta ♾️</p>
@@ -595,7 +853,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-1-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-1-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>DevOps Prerequisite Course</h3>
                 <p>by KodeKloud ☁️</p>
@@ -605,7 +868,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-2-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-2-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Git Basics for DevOps</h3>
                 <p>by KodeKloud ☁️</p>
@@ -615,7 +883,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-3-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-3-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Jenkins for Beginners</h3>
                 <p>by KodeKloud ☁️</p>
@@ -625,7 +898,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-4-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-4-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Docker Basics for DevOps</h3>
                 <p>by KodeKloud ☁️</p>
@@ -635,7 +913,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-5-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-5-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Kubernetes Basics for DevOps</h3>
                 <p>by KodeKloud ☁️</p>
@@ -645,7 +928,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-img-6.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-6-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Python for Absolute Beginners</h3>
                 <p>by KodeKloud ☁️</p>
@@ -655,7 +943,12 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/Dps-7-img.png" alt="DEVops Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/Dps-7-img.png"
+                alt="DEVops Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Ansible for Beginners</h3>
                 <p>by KodeKloud ☁️</p>
@@ -665,12 +958,185 @@
               </div>
             </div>
             <div class="cert-card">
-              <img src="img/certif_1.jpg" alt="Generative AI Certificate" />
+              <img
+                loading="lazy"
+                decoding="async"
+                src="img/certif_1.jpg"
+                alt="Generative AI Certificate"
+              />
               <div class="cert-overlay">
                 <h3>Generative AI Certificate</h3>
                 <p>by Udemy</p>
                 <div class="cert-links">
                   <a href="img/Certi_1.pdf" target="_blank" class="btn view">View Certificate</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="project-category certification-panel"
+          id="internship-panel"
+          role="tabpanel"
+          aria-labelledby="internship-tab"
+          data-cert-panel="internship"
+          hidden
+        >
+          <div class="project-category-heading">
+            <p class="title">-INTERNSHIP</p>
+            <h3>Internship experience</h3>
+            <p class="para">
+              Python Full Stack Development internship with ApexPlanet Software Pvt. Ltd.
+            </p>
+          </div>
+          <div class="project-grid">
+            <div class="cert-card">
+              <img
+                src="img/Apexplanet-cert-img.png"
+                alt="ApexPlanet Python Full Stack Development internship completion certificate"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cert-overlay">
+                <h3>Python Full Stack Development Internship</h3>
+                <p>ApexPlanet Software Pvt. Ltd. · Apr 3 - May 3, 2026</p>
+                <div class="cert-links">
+                  <a
+                    href="img/Apexplanet-cert.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn view"
+                    >View Certificate</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="project-category certification-panel"
+          id="hackathon-panel"
+          role="tabpanel"
+          aria-labelledby="hackathon-tab"
+          data-cert-panel="hackathon"
+          hidden
+        >
+          <div class="project-category-heading">
+            <p class="title">-HACKATHON</p>
+            <h3>Hackathons &amp; challenges</h3>
+            <p class="para">Projects, participation, and achievements from hackathons.</p>
+          </div>
+          <div class="project-grid">
+            <div class="cert-card">
+              <img
+                src="img/Vistera-img.jpeg"
+                alt="VISTERA 2026 hackathon participation certificate"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cert-overlay">
+                <h3>VISTERA 2026</h3>
+                <p>36-hour National Hackathon · TKRCET &amp; ISTE Student Chapter</p>
+                <div class="cert-links">
+                  <a
+                    href="img/Vistera.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn view"
+                    >View Certificate</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="cert-card">
+              <img
+                src="img/q-arena.jpeg"
+                alt="Quantum Arena national-level hackathon participation certificate"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cert-overlay">
+                <h3>Quantum Arena</h3>
+                <p>36-hour National-Level Hackathon · TKRCET</p>
+                <div class="cert-links">
+                  <a
+                    href="img/q-arena.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn view"
+                    >View Certificate</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="project-category certification-panel"
+          id="workshops-panel"
+          role="tabpanel"
+          aria-labelledby="workshops-tab"
+          data-cert-panel="workshops"
+          hidden
+        >
+          <div class="project-category-heading">
+            <p class="title">-WORKSHOPS</p>
+            <h3>Workshops</h3>
+            <p class="para">Hands-on learning experiences and practical workshops.</p>
+          </div>
+          <div class="project-grid">
+            <div class="cert-card">
+              <img
+                src="img/Be10x png.png"
+                alt="Be10x AI Tools Workshop certificate"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cert-overlay">
+                <h3>AI Tools Workshop</h3>
+                <p>by Be10x Official</p>
+                <div class="cert-links">
+                  <a
+                    href="img/Be10x pdf.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn view"
+                    >View Certificate</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="cert-card">
+              <img
+                src="img/IDC-img.jpeg"
+                alt="Indian Data Club AI Security Session participation certificate"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cert-overlay">
+                <h3>AI Security Session</h3>
+                <p>by Indian Data Club (IDC)</p>
+                <div class="cert-links">
+                  <a href="img/IDC.pdf" target="_blank" rel="noopener noreferrer" class="btn view"
+                    >View Certificate</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="cert-card">
+              <img
+                src="img/AWS-img.png"
+                alt="AWS Student Builder Group achievement certificate"
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="cert-overlay">
+                <h3>AWS Student Builder Group</h3>
+                <p>by AWS Student Builder Group at TKRCET</p>
+                <div class="cert-links">
+                  <a href="img/AWS.pdf" target="_blank" rel="noopener noreferrer" class="btn view"
+                    >View Certificate</a
+                  >
                 </div>
               </div>
             </div>
@@ -904,6 +1370,9 @@
 
     <!-- Portfolio effects: preserved boot + new AI Journey -->
     <script src="js/portfolio-effects.js"></script>
+
+    <!-- Lightweight certification category tabs -->
+    <script src="js/certifications.js"></script>
 
     <!-- Premium Animations & Features -->
     <script src="js/animations.js"></script>

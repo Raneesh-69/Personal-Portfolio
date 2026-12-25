@@ -4268,6 +4268,199 @@ main-footer .section {
   border-bottom: 1px solid rgba(242, 108, 79, 0.1);
 }
 
+.certification-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 3rem auto 0;
+  padding: 0.5rem;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid rgba(242, 108, 79, 0.14);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  box-shadow: 0 12px 32px rgba(107, 52, 37, 0.07);
+}
+
+.certification-tab {
+  min-height: 4.7rem;
+  padding: 1rem 2rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #44444e;
+  font: inherit;
+  font-size: 1.7rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.certification-tab:hover {
+  color: #c34f36;
+  transform: translateY(-1px);
+}
+
+.certification-tab.is-active {
+  color: #fff;
+  background: linear-gradient(135deg, #ff7659, #e65337);
+  box-shadow:
+    0 9px 22px rgba(230, 83, 55, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.certification-tab:focus-visible {
+  outline: 3px solid rgba(242, 108, 79, 0.45);
+  outline-offset: 3px;
+}
+
+.certification-panel[hidden] {
+  display: none !important;
+}
+
+.certification-section .certification-panel {
+  animation: certification-panel-enter 220ms ease both;
+}
+
+@keyframes certification-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.certification-section .project-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  gap: clamp(1.4rem, 2vw, 2.4rem);
+  margin-top: 3rem;
+}
+
+.certification-section .cert-card {
+  height: 27rem;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 1.8rem;
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+  box-shadow: 0 16px 38px rgba(67, 43, 35, 0.1);
+}
+
+.certification-section .cert-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: none;
+  transition: transform 280ms ease;
+}
+
+.certification-section .cert-card:hover img,
+.certification-section .cert-card:focus-within img {
+  transform: scale(1.035);
+}
+
+.certification-section .cert-overlay {
+  padding: 2rem;
+  background: linear-gradient(180deg, transparent 4%, rgba(26, 22, 24, 0.88) 100%);
+  color: #fff;
+  opacity: 0;
+  transition: opacity 200ms ease;
+  backdrop-filter: none;
+}
+
+.certification-section .cert-card:hover .cert-overlay,
+.certification-section .cert-card:focus-within .cert-overlay {
+  opacity: 1;
+}
+
+.certification-section .cert-overlay h3,
+.certification-section .cert-overlay p {
+  color: #fff;
+}
+
+.certification-section .cert-overlay h3 {
+  max-width: 32rem;
+  font-size: 1.8rem;
+}
+
+.certification-section .btn.view {
+  background: #ff7659;
+}
+
+.cert-placeholder {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  max-width: 66rem;
+  margin: 3rem auto 0;
+  padding: clamp(2.4rem, 6vw, 4.8rem);
+  border: 1px dashed rgba(242, 108, 79, 0.38);
+  border-radius: 2rem;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(242, 108, 79, 0.1), transparent 30%),
+    rgba(255, 255, 255, 0.68);
+  text-align: center;
+}
+
+.cert-placeholder-mark {
+  display: grid;
+  width: 4.8rem;
+  height: 4.8rem;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(242, 108, 79, 0.12);
+  color: #e65d41;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.cert-placeholder h4 {
+  margin: 0;
+  color: #171922;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.cert-placeholder p {
+  margin: 0;
+  color: #686873;
+}
+
+@media (hover: none), (max-width: 767px) {
+  .certification-tabs {
+    width: 100%;
+    border-radius: 2rem;
+  }
+
+  .certification-tab {
+    flex: 1 1 11rem;
+  }
+
+  .certification-section .cert-overlay {
+    min-height: 60%;
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .certification-section .certification-panel,
+  .certification-tab,
+  .certification-section .cert-card img,
+  .certification-section .cert-overlay {
+    animation: none;
+    transition: none;
+  }
+}
+
 /* ================================================================
    AMBIENT GLOW
    ================================================================ */
